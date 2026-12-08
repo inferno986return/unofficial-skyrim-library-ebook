@@ -486,7 +486,7 @@
 						"fileName": "instruction/dragonlanguage.xhtml"
 					},
 					{
-						"pageName": "Herbalist’s guide to Skyrim",
+						"pageName": "Herbalist’s Guide to Skyrim",
 						"fileName": "instruction/herbalistsguidetoskyrim.xhtml"
 					},
 					{
@@ -628,8 +628,54 @@
 				"fileName": "politics/politics.xhtml",
 				"subheadings": [
 					{
+						"pageName": "Antecedents of Dwemer Law",
+						"fileName": "politics/antecedentsofdwemerlaw.xhtml"
+					},
+					{
+						"pageName": "The Black Arts on Trial",
+						"fileName": "politics/theblackartsontrial.xhtml",
+						"subheadings": [
+							{
+								"pageName": "History",
+								"fileName": "politics/theblackartsontrial.xhtml#history"
+							},
+							{
+								"pageName": "Argument",
+								"fileName": "politics/theblackartsontrial.xhtml#argument"
+							},
+							{
+								"pageName": "Conclusion",
+								"fileName": "politics/theblackartsontrial.xhtml#conclusion"
+							},
+							{
+								"pageName": "Afterword",
+								"fileName": "politics/theblackartsontrial.xhtml#afterword"
+							}
+						]
+					},
+					{
+						"pageName": "The Code of Malacath",
+						"fileName": "politics/thecodeofmalacath.xhtml"
+					},
+					{
+						"pageName": "Dunmer of Skyrim",
+						"fileName": "politics/dunmerofskyrim.xhtml"
+					},
+					{
 						"pageName": "Nords of Skyrim",
 						"fileName": "politics/nordsofskyrim.xhtml"
+					},
+					{
+						"pageName": "Scourge of the Gray Quarter",
+						"fileName": "politics/scourgeofthegrayquarter.xhtml"
+					},
+					{
+						"pageName": "Skyrim’s Rule",
+						"fileName": "politics/skyrimsrule.xhtml"
+					},
+					{
+						"pageName": "The Talos Mistake",
+						"fileName": "politics/thetalosmistake.xhtml"
 					}
 				]
 			},
@@ -840,6 +886,26 @@
 						"fileName": "unobtainable/gallusjournal.xhtml"
 					},
 					{
+						"pageName": "Habd’s Death Letter",
+						"fileName": "unobtainable/habdsdeathletter.xhtml"
+					},
+					{
+						"pageName": "Letter from Jon",
+						"fileName": "unobtainable/letterfromjon.xhtml"
+					},
+					{
+						"pageName": "Letter to Vals Veran",
+						"fileName": "unobtainable/lettertovalsveran.xhtml"
+					},
+					{
+						"pageName": "Mzinchaleft Guard’s Note",
+						"fileName": "unobtainable/mzinchaleftguardsnote.xhtml"
+					},
+					{
+						"pageName": "Scribbled Note",
+						"fileName": "unobtainable/scribblednote.xhtml"
+					},
+					{
 						"pageName": "The Secrets of Ragnvald",
 						"fileName": "unobtainable/secretsofregnvald.xhtml"
 					},
@@ -856,7 +922,44 @@
 					{
 						"pageName": "The Crimson Dirks",
 						"fileName": "creationclub/thecrimsondirks.xhtml",
-						"subheadings": []
+						"subheadings": [
+							{
+								"pageName": "Book 1",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book1"
+							},
+							{
+								"pageName": "Book 2",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book2"
+							},
+							{
+								"pageName": "Book 3",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book3"
+							},
+							{
+								"pageName": "Book 4",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book4"
+							},
+							{
+								"pageName": "Book 5",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book5"
+							},
+							{
+								"pageName": "Book 6",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book6"
+							},
+							{
+								"pageName": "Book 7",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book7"
+							},
+							{
+								"pageName": "Book 8",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book8"
+							},
+							{
+								"pageName": "Book 9",
+								"fileName": "creationclub/thecrimsondirks.xhtml#book9"
+							}
+						]
 					},
 					{
 						"pageName": "Dinner Menu",

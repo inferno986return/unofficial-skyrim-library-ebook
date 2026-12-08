@@ -1,4 +1,4 @@
-/* ebookbuild.css - Licenced under Creative Commons Zero 1.0 (CC0)
+/* ebookbuild.css - Licenced under Creative Commons Zero 1.0 (CC0) */
 
 /*Fonts*/
 
@@ -360,6 +360,46 @@ img.dragonfly {
     float: left;
     margin-top: 1.2em;
     margin-right: 0.5em;
+}
+
+img.hagraven-claw {
+    width: 129.5px;
+    height: 175px;
+    float: right;
+    margin-top: 1.2em;
+    margin-left: 0.5em;
+}
+
+img.jazbay {
+    width: 188px;
+    height: 183px;
+    float: left;
+    margin-top: 1.2em;
+    margin-right: 0.5em;
+}
+
+img.moth-wing {
+    width: 115.5px;
+    height: 265px;
+    float: right;
+    margin-top: 1.2em;
+    margin-left: 0.5em;
+}
+
+img.tundra-cotton {
+    width: 140px;
+    height: 294.5px;
+    float: left;
+    margin-top: 1.2em;
+    margin-right: 0.5em;
+}
+
+img.nightshade {
+    width: 81px;
+    height: 291px;
+    float: right;
+    margin-top: 1.2em;
+    margin-left: 0.5em;
 }
 
 .daedric {
