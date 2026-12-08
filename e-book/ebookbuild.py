@@ -528,6 +528,96 @@ def GenChksum(data):
         f.write(output)
 
 
+def LintEbook(oebps_dir, data):
+    """Read-only style and consistency linter for book XHTML files and TOC/metadata cross-checks."""
+    if not bool(data.get("enableLint", True)):
+        return
+
+    print("Linting XHTML files and checking toc.xhtml vs metadata.json...")
+    skip_files = {
+        "nav.xhtml", "toc.xhtml", "bookcover.xhtml", "title.xhtml",
+        "indicia.xhtml", "foreword.xhtml", "motleypress.xhtml", "editorsnotes.xhtml"
+    }
+    warnings = []
+
+    # 1. Cross-check linked hrefs in toc.xhtml vs fileNames in metadata.json
+    meta_files = set()
+    def collect_meta(items):
+        for item in items:
+            meta_files.add(item["fileName"].split("#")[0])
+            if item.get("subheadings"):
+                collect_meta(item["subheadings"])
+    collect_meta(data.get("pages", []))
+
+    toc_path = os.path.join(oebps_dir, data.get("tocFile", "toc.xhtml"))
+    if os.path.exists(toc_path):
+        try:
+            toc_tree = etree.parse(toc_path)
+            for href in toc_tree.xpath("//x:a/@href", namespaces={"x": XHTML_NS}):
+                base = href.split("#")[0]
+                if base and base not in meta_files:
+                    warnings.append(f"toc.xhtml links '{base}', which is not listed in metadata.json")
+        except Exception as e:
+            warnings.append(f"Could not parse toc.xhtml for cross-check: {e}")
+
+    # 2. Typography & markup checks across book XHTML files
+    re_ord = re.compile(r"\b\d+(?:st|nd|rd|th)\b")
+    for dirname, _, files in os.walk(oebps_dir):
+        for file in sorted(files):
+            if not file.lower().endswith(".xhtml"):
+                continue
+            full_path = os.path.join(dirname, file)
+            rel = os.path.relpath(full_path, oebps_dir).replace(os.sep, "/")
+            if rel in skip_files or "kolbandthedragon-page" in rel:
+                continue
+            try:
+                tree = etree.parse(full_path)
+            except Exception as e:
+                warnings.append(f"{rel}: XML parse error: {e}")
+                continue
+
+            body = tree.find(f"{{{XHTML_NS}}}body")
+            if body is None:
+                continue
+
+            issues = []
+            unwrapped = len((body.text or "").strip()) + sum(len((ch.tail or "").strip()) for ch in body)
+            if unwrapped > 10:
+                issues.append(f"unwrapped body text ({unwrapped} chars)")
+
+            body_text = "".join(body.itertext())
+            if "\"" in body_text:
+                issues.append(f"straight double quotes ({body_text.count(chr(34))})")
+            if "'" in body_text:
+                issues.append(f"straight single quotes ({body_text.count(chr(39))})")
+            if "--" in body_text:
+                issues.append("double hyphen (--)")
+            if "[sic]" in body_text.lower() or "(sic)" in body_text.lower():
+                issues.append("contains [sic]")
+            if "..." in body_text:
+                issues.append("three dots (...) instead of ellipsis")
+
+            unsup = []
+            for el in body.iter():
+                if el.tag == f"{{{XHTML_NS}}}sup":
+                    continue
+                for txt in (el.text, el.tail):
+                    if txt:
+                        unsup.extend(re_ord.findall(txt))
+            if unsup:
+                issues.append(f"unsuperscripted ordinal(s): {', '.join(unsup[:3])}")
+
+            if issues:
+                warnings.append(f"{rel}: " + "; ".join(issues))
+
+    if warnings:
+        print(f"  -> {len(warnings)} lint warning(s):")
+        for w in warnings:
+            print(f"     [LINT] {w}")
+    else:
+        print("  -> Lint passed with 0 warnings!")
+
+
 def GenMetainf(data):
     """Runs the main build process for the e-book."""
     try:
@@ -536,6 +626,7 @@ def GenMetainf(data):
             raise FileNotFoundError(f"The container folder '{oebps_dir}' does not exist.")
 
         GenPackagingFiles(data)
+        LintEbook(oebps_dir, data)
         GenOPF(oebps_dir, data)
         GenNav(oebps_dir, data)
         GenNCX(oebps_dir, data)

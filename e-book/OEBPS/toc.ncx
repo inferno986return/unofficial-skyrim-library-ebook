@@ -645,468 +645,726 @@
           <content src="journals/cicerosjournal.xhtml#vol5"/>
         </navPoint>
       </navPoint>
+      <navPoint id="navpoint-107" playOrder="107">
+        <navLabel>
+          <text>A Dream of Sovngarde</text>
+        </navLabel>
+        <content src="journals/adreamofsovngarde.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-108" playOrder="108">
+        <navLabel>
+          <text>Flight from the Thalmor</text>
+        </navLabel>
+        <content src="journals/flightfromthethalmor.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-109" playOrder="109">
+        <navLabel>
+          <text>Gallus’s Encoded Journal</text>
+        </navLabel>
+        <content src="journals/gallusencodedjournal.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-110" playOrder="110">
+        <navLabel>
+          <text>Rising Threat</text>
+        </navLabel>
+        <content src="journals/risingthreat.xhtml"/>
+        <navPoint id="navpoint-111" playOrder="111">
+          <navLabel>
+            <text>Volume I</text>
+          </navLabel>
+          <content src="journals/risingthreat.xhtml#vol1"/>
+        </navPoint>
+        <navPoint id="navpoint-112" playOrder="112">
+          <navLabel>
+            <text>Volume II</text>
+          </navLabel>
+          <content src="journals/risingthreat.xhtml#vol2"/>
+        </navPoint>
+        <navPoint id="navpoint-113" playOrder="113">
+          <navLabel>
+            <text>Volume III</text>
+          </navLabel>
+          <content src="journals/risingthreat.xhtml#vol3"/>
+        </navPoint>
+        <navPoint id="navpoint-114" playOrder="114">
+          <navLabel>
+            <text>Volume IV</text>
+          </navLabel>
+          <content src="journals/risingthreat.xhtml#vol4"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navpoint-115" playOrder="115">
+        <navLabel>
+          <text>Ruins of Kemel-Ze</text>
+        </navLabel>
+        <content src="journals/ruinsofkemelze.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-116" playOrder="116">
+        <navLabel>
+          <text>Skorm Snow-Strider’s Journal</text>
+        </navLabel>
+        <content src="journals/skormsnowstridersjournal.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-117" playOrder="117">
+        <navLabel>
+          <text>Twin Secrets</text>
+        </navLabel>
+        <content src="journals/twinsecrets.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-118" playOrder="118">
+        <navLabel>
+          <text>Wabbajack</text>
+        </navLabel>
+        <content src="journals/wabbajack.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-119" playOrder="119">
+        <navLabel>
+          <text>Watcher of Stones</text>
+        </navLabel>
+        <content src="journals/watcherofstones.xhtml"/>
+      </navPoint>
     </navPoint>
-    <navPoint id="navpoint-107" playOrder="107">
+    <navPoint id="navpoint-120" playOrder="120">
       <navLabel>
         <text>Notes &amp; Letters</text>
       </navLabel>
       <content src="notes/notes.xhtml"/>
-      <navPoint id="navpoint-108" playOrder="108">
+      <navPoint id="navpoint-121" playOrder="121">
         <navLabel>
           <text>Charwich-Koniinge Letters</text>
         </navLabel>
         <content src="notes/charwichkoniingeletters.xhtml"/>
-        <navPoint id="navpoint-109" playOrder="109">
+        <navPoint id="navpoint-122" playOrder="122">
           <navLabel>
             <text>Volume 1</text>
           </navLabel>
           <content src="notes/charwichkoniingeletters.xhtml#vol1"/>
         </navPoint>
-        <navPoint id="navpoint-110" playOrder="110">
+        <navPoint id="navpoint-123" playOrder="123">
           <navLabel>
             <text>Volume 2</text>
           </navLabel>
           <content src="notes/charwichkoniingeletters.xhtml#vol2"/>
         </navPoint>
-        <navPoint id="navpoint-111" playOrder="111">
+        <navPoint id="navpoint-124" playOrder="124">
           <navLabel>
             <text>Volume 3</text>
           </navLabel>
           <content src="notes/charwichkoniingeletters.xhtml#vol3"/>
         </navPoint>
-        <navPoint id="navpoint-112" playOrder="112">
+        <navPoint id="navpoint-125" playOrder="125">
           <navLabel>
             <text>Volume 4</text>
           </navLabel>
           <content src="notes/charwichkoniingeletters.xhtml#vol4"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-113" playOrder="113">
+      <navPoint id="navpoint-126" playOrder="126">
         <navLabel>
           <text>A Game at Dinner</text>
         </navLabel>
         <content src="notes/agameatdinner.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-114" playOrder="114">
+      <navPoint id="navpoint-127" playOrder="127">
         <navLabel>
           <text>On the Great Collapse</text>
         </navLabel>
         <content src="notes/greatcollapse.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-115" playOrder="115">
+      <navPoint id="navpoint-128" playOrder="128">
         <navLabel>
           <text>The Nirnroot Missive</text>
         </navLabel>
         <content src="notes/thenirnrootmissive.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-116" playOrder="116">
+      <navPoint id="navpoint-129" playOrder="129">
         <navLabel>
           <text>Report: Disaster at Ionith</text>
         </navLabel>
         <content src="notes/reportdisasterationith.xhtml"/>
-        <navPoint id="navpoint-117" playOrder="117">
+        <navPoint id="navpoint-130" playOrder="130">
           <navLabel>
             <text>Part I: Preparations</text>
           </navLabel>
           <content src="notes/reportdisasterationith.xhtml#part1"/>
         </navPoint>
-        <navPoint id="navpoint-118" playOrder="118">
+        <navPoint id="navpoint-131" playOrder="131">
           <navLabel>
             <text>Part II: The Invasion of Akavir</text>
           </navLabel>
           <content src="notes/reportdisasterationith.xhtml#part2"/>
         </navPoint>
-        <navPoint id="navpoint-119" playOrder="119">
+        <navPoint id="navpoint-132" playOrder="132">
           <navLabel>
             <text>Part III: The Destruction of the Expeditionary Force</text>
           </navLabel>
           <content src="notes/reportdisasterationith.xhtml#part3"/>
         </navPoint>
-        <navPoint id="navpoint-120" playOrder="120">
+        <navPoint id="navpoint-133" playOrder="133">
           <navLabel>
             <text>Part IV: Conclusion</text>
           </navLabel>
           <content src="notes/reportdisasterationith.xhtml#part4"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-121" playOrder="121">
+      <navPoint id="navpoint-134" playOrder="134">
         <navLabel>
           <text>Response to Bero’s Speech</text>
         </navLabel>
         <content src="notes/responsetoberosspeech.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-122" playOrder="122">
+      <navPoint id="navpoint-135" playOrder="135">
         <navLabel>
           <text>The Windhelm Letters</text>
         </navLabel>
         <content src="notes/thewindhelmletters.xhtml"/>
       </navPoint>
     </navPoint>
-    <navPoint id="navpoint-123" playOrder="123">
+    <navPoint id="navpoint-136" playOrder="136">
       <navLabel>
         <text>Plays, Poetry, &amp; Riddles</text>
       </navLabel>
       <content src="plays/plays.xhtml"/>
-      <navPoint id="navpoint-124" playOrder="124">
+      <navPoint id="navpoint-137" playOrder="137">
+        <navLabel>
+          <text>Death Blow of Abernanit</text>
+        </navLabel>
+        <content src="plays/deathblowofabernanit.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-138" playOrder="138">
+        <navLabel>
+          <text>Five Songs of King Wulfharth</text>
+        </navLabel>
+        <content src="plays/fivesongsofkingwulfharth.xhtml"/>
+        <navPoint id="navpoint-139" playOrder="139">
+          <navLabel>
+            <text>Shor’s Tongue</text>
+          </navLabel>
+          <content src="plays/fivesongsofkingwulfharth.xhtml#shors-tongue"/>
+        </navPoint>
+        <navPoint id="navpoint-140" playOrder="140">
+          <navLabel>
+            <text>Kyne’s Son</text>
+          </navLabel>
+          <content src="plays/fivesongsofkingwulfharth.xhtml#kynes-son"/>
+        </navPoint>
+        <navPoint id="navpoint-141" playOrder="141">
+          <navLabel>
+            <text>Old Knocker</text>
+          </navLabel>
+          <content src="plays/fivesongsofkingwulfharth.xhtml#old-knocker"/>
+        </navPoint>
+        <navPoint id="navpoint-142" playOrder="142">
+          <navLabel>
+            <text>The Ash King</text>
+          </navLabel>
+          <content src="plays/fivesongsofkingwulfharth.xhtml#the-ash-king"/>
+        </navPoint>
+        <navPoint id="navpoint-143" playOrder="143">
+          <navLabel>
+            <text>Red Mountain</text>
+          </navLabel>
+          <content src="plays/fivesongsofkingwulfharth.xhtml#red-mountain"/>
+        </navPoint>
+        <navPoint id="navpoint-144" playOrder="144">
+          <navLabel>
+            <text>The Secret Song of Wulfharth Ash-King</text>
+          </navLabel>
+          <content src="plays/fivesongsofkingwulfharth.xhtml#secret-song"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navpoint-145" playOrder="145">
+        <navLabel>
+          <text>The Four Totems of Volskygge</text>
+        </navLabel>
+        <content src="plays/thefourtotemsofvolskygge.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-146" playOrder="146">
+        <navLabel>
+          <text>Horror of Castle Xyr</text>
+        </navLabel>
+        <content src="plays/horrorofcastlexyr.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-147" playOrder="147">
+        <navLabel>
+          <text>A Hypothetical Treachery</text>
+        </navLabel>
+        <content src="plays/ahypotheticaltreachery.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-148" playOrder="148">
+        <navLabel>
+          <text>King Olaf’s Verse</text>
+        </navLabel>
+        <content src="plays/kingolafsverse.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-149" playOrder="149">
         <navLabel>
           <text>Legend of Krately House</text>
         </navLabel>
         <content src="plays/legendofkratelyhouse.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-125" playOrder="125">
+      <navPoint id="navpoint-150" playOrder="150">
+        <navLabel>
+          <text>Love Poem</text>
+        </navLabel>
+        <content src="plays/lovepoem.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-151" playOrder="151">
+        <navLabel>
+          <text>The Lusty Argonian Maid</text>
+        </navLabel>
+        <content src="plays/thelustyargonianmaid.xhtml"/>
+        <navPoint id="navpoint-152" playOrder="152">
+          <navLabel>
+            <text>Volume 1 – Act IV, Scene III</text>
+          </navLabel>
+          <content src="plays/thelustyargonianmaid.xhtml#act4-scene3"/>
+        </navPoint>
+        <navPoint id="navpoint-153" playOrder="153">
+          <navLabel>
+            <text>Volume 2 – Act VII, Scene II</text>
+          </navLabel>
+          <content src="plays/thelustyargonianmaid.xhtml#act7-scene2"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navpoint-154" playOrder="154">
+        <navLabel>
+          <text>Ode to the Tundrastriders</text>
+        </navLabel>
+        <content src="plays/odetothetundrastriders.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-155" playOrder="155">
+        <navLabel>
+          <text>Pirate King of the Abecean</text>
+        </navLabel>
+        <content src="plays/piratekingoftheabecean.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-156" playOrder="156">
+        <navLabel>
+          <text>Power of the Elements</text>
+        </navLabel>
+        <content src="plays/poweroftheelements.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-157" playOrder="157">
+        <navLabel>
+          <text>The Red Book of Riddles</text>
+        </navLabel>
+        <content src="plays/theredbookofriddles.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-158" playOrder="158">
+        <navLabel>
+          <text>Song of Hrormir</text>
+        </navLabel>
+        <content src="plays/songofhrormir.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-159" playOrder="159">
+        <navLabel>
+          <text>Song of the Alchemists</text>
+        </navLabel>
+        <content src="plays/songofthealchemists.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-160" playOrder="160">
+        <navLabel>
+          <text>Song of the Askelde Men</text>
+        </navLabel>
+        <content src="plays/songoftheaskeldemen.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-161" playOrder="161">
+        <navLabel>
+          <text>Songs of Skyrim</text>
+        </navLabel>
+        <content src="plays/songsofskyrim.xhtml"/>
+        <navPoint id="navpoint-162" playOrder="162">
+          <navLabel>
+            <text>Ragnar the Red</text>
+          </navLabel>
+          <content src="plays/songsofskyrim.xhtml#ragnar-the-red"/>
+        </navPoint>
+        <navPoint id="navpoint-163" playOrder="163">
+          <navLabel>
+            <text>The Dragonborn Comes</text>
+          </navLabel>
+          <content src="plays/songsofskyrim.xhtml#the-dragonborn-comes"/>
+        </navPoint>
+        <navPoint id="navpoint-164" playOrder="164">
+          <navLabel>
+            <text>The Age of Oppression &amp; The Age of Aggression</text>
+          </navLabel>
+          <content src="plays/songsofskyrim.xhtml#age-of-oppression"/>
+        </navPoint>
+        <navPoint id="navpoint-165" playOrder="165">
+          <navLabel>
+            <text>Song of the Dragonborn</text>
+          </navLabel>
+          <content src="plays/songsofskyrim.xhtml#song-of-the-dragonborn"/>
+        </navPoint>
+        <navPoint id="navpoint-166" playOrder="166">
+          <navLabel>
+            <text>Tale of the Tongues</text>
+          </navLabel>
+          <content src="plays/songsofskyrim.xhtml#tale-of-the-tongues"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navpoint-167" playOrder="167">
+        <navLabel>
+          <text>The Third Door</text>
+        </navLabel>
+        <content src="plays/thethirddoor.xhtml"/>
+      </navPoint>
+      <navPoint id="navpoint-168" playOrder="168">
         <navLabel>
           <text>Yellow Book of Riddles</text>
         </navLabel>
         <content src="plays/yellowbookofriddles.xhtml"/>
       </navPoint>
     </navPoint>
-    <navPoint id="navpoint-126" playOrder="126">
+    <navPoint id="navpoint-169" playOrder="169">
       <navLabel>
         <text>Politics &amp; Law</text>
       </navLabel>
       <content src="politics/politics.xhtml"/>
-      <navPoint id="navpoint-127" playOrder="127">
+      <navPoint id="navpoint-170" playOrder="170">
         <navLabel>
           <text>Antecedents of Dwemer Law</text>
         </navLabel>
         <content src="politics/antecedentsofdwemerlaw.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-128" playOrder="128">
+      <navPoint id="navpoint-171" playOrder="171">
         <navLabel>
           <text>The Black Arts on Trial</text>
         </navLabel>
         <content src="politics/theblackartsontrial.xhtml"/>
-        <navPoint id="navpoint-129" playOrder="129">
+        <navPoint id="navpoint-172" playOrder="172">
           <navLabel>
             <text>History</text>
           </navLabel>
           <content src="politics/theblackartsontrial.xhtml#history"/>
         </navPoint>
-        <navPoint id="navpoint-130" playOrder="130">
+        <navPoint id="navpoint-173" playOrder="173">
           <navLabel>
             <text>Argument</text>
           </navLabel>
           <content src="politics/theblackartsontrial.xhtml#argument"/>
         </navPoint>
-        <navPoint id="navpoint-131" playOrder="131">
+        <navPoint id="navpoint-174" playOrder="174">
           <navLabel>
             <text>Conclusion</text>
           </navLabel>
           <content src="politics/theblackartsontrial.xhtml#conclusion"/>
         </navPoint>
-        <navPoint id="navpoint-132" playOrder="132">
+        <navPoint id="navpoint-175" playOrder="175">
           <navLabel>
             <text>Afterword</text>
           </navLabel>
           <content src="politics/theblackartsontrial.xhtml#afterword"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-133" playOrder="133">
+      <navPoint id="navpoint-176" playOrder="176">
         <navLabel>
           <text>The Code of Malacath</text>
         </navLabel>
         <content src="politics/thecodeofmalacath.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-134" playOrder="134">
+      <navPoint id="navpoint-177" playOrder="177">
         <navLabel>
           <text>Dunmer of Skyrim</text>
         </navLabel>
         <content src="politics/dunmerofskyrim.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-135" playOrder="135">
+      <navPoint id="navpoint-178" playOrder="178">
         <navLabel>
           <text>Nords of Skyrim</text>
         </navLabel>
         <content src="politics/nordsofskyrim.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-136" playOrder="136">
+      <navPoint id="navpoint-179" playOrder="179">
         <navLabel>
           <text>Scourge of the Gray Quarter</text>
         </navLabel>
         <content src="politics/scourgeofthegrayquarter.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-137" playOrder="137">
+      <navPoint id="navpoint-180" playOrder="180">
         <navLabel>
           <text>Skyrim’s Rule</text>
         </navLabel>
         <content src="politics/skyrimsrule.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-138" playOrder="138">
+      <navPoint id="navpoint-181" playOrder="181">
         <navLabel>
           <text>The Talos Mistake</text>
         </navLabel>
         <content src="politics/thetalosmistake.xhtml"/>
       </navPoint>
     </navPoint>
-    <navPoint id="navpoint-139" playOrder="139">
+    <navPoint id="navpoint-182" playOrder="182">
       <navLabel>
         <text>Religion &amp; Prophecy</text>
       </navLabel>
       <content src="religion/religion.xhtml"/>
-      <navPoint id="navpoint-140" playOrder="140">
+      <navPoint id="navpoint-183" playOrder="183">
         <navLabel>
           <text>The Book of the Dragonborn</text>
         </navLabel>
         <content src="religion/thebookofthedragonborn.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-141" playOrder="141">
+      <navPoint id="navpoint-184" playOrder="184">
         <navLabel>
           <text>Lycanthropic Legends of Skyrim</text>
         </navLabel>
         <content src="religion/lycanthrophiclegendsofskyrim.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-142" playOrder="142">
+      <navPoint id="navpoint-185" playOrder="185">
         <navLabel>
           <text>Sithis</text>
         </navLabel>
         <content src="religion/sithis.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-143" playOrder="143">
+      <navPoint id="navpoint-186" playOrder="186">
         <navLabel>
           <text>The Monomyth</text>
         </navLabel>
         <content src="religion/themonomyth.xhtml"/>
-        <navPoint id="navpoint-144" playOrder="144">
+        <navPoint id="navpoint-187" playOrder="187">
           <navLabel>
             <text>The Dragon God and the Missing God</text>
           </navLabel>
           <content src="religion/themonomyth.xhtml#dragon-god"/>
         </navPoint>
-        <navPoint id="navpoint-145" playOrder="145">
+        <navPoint id="navpoint-188" playOrder="188">
           <navLabel>
             <text>The Myth of Aurbis</text>
           </navLabel>
           <content src="religion/themonomyth.xhtml#myth-aurbis"/>
         </navPoint>
-        <navPoint id="navpoint-146" playOrder="146">
+        <navPoint id="navpoint-189" playOrder="189">
           <navLabel>
             <text>Lorkhan</text>
           </navLabel>
           <content src="religion/themonomyth.xhtml#lorkhan"/>
         </navPoint>
-        <navPoint id="navpoint-147" playOrder="147">
+        <navPoint id="navpoint-190" playOrder="190">
           <navLabel>
             <text>Yokudan, “Satakal the Worldskin”</text>
           </navLabel>
           <content src="religion/themonomyth.xhtml#yokudan"/>
         </navPoint>
-        <navPoint id="navpoint-148" playOrder="148">
+        <navPoint id="navpoint-191" playOrder="191">
           <navLabel>
             <text>Cyrodilic “Shezarr’s Song”</text>
           </navLabel>
           <content src="religion/themonomyth.xhtml#cyrodilic"/>
         </navPoint>
-        <navPoint id="navpoint-149" playOrder="149">
+        <navPoint id="navpoint-192" playOrder="192">
           <navLabel>
             <text>Altmeri “The Heart of the World”</text>
           </navLabel>
           <content src="religion/themonomyth.xhtml#altmeri"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-150" playOrder="150">
+      <navPoint id="navpoint-193" playOrder="193">
         <navLabel>
           <text>Mythic Dawn Commentaries</text>
         </navLabel>
         <content src="religion/mythicdawncommentaries.xhtml"/>
-        <navPoint id="navpoint-151" playOrder="151">
+        <navPoint id="navpoint-194" playOrder="194">
           <navLabel>
             <text>Book One</text>
           </navLabel>
           <content src="religion/mythicdawncommentaries.xhtml#book-one"/>
         </navPoint>
-        <navPoint id="navpoint-152" playOrder="152">
+        <navPoint id="navpoint-195" playOrder="195">
           <navLabel>
             <text>Book Two</text>
           </navLabel>
           <content src="religion/mythicdawncommentaries.xhtml#book-two"/>
         </navPoint>
-        <navPoint id="navpoint-153" playOrder="153">
+        <navPoint id="navpoint-196" playOrder="196">
           <navLabel>
             <text>Book Three</text>
           </navLabel>
           <content src="religion/mythicdawncommentaries.xhtml#book-three"/>
         </navPoint>
-        <navPoint id="navpoint-154" playOrder="154">
+        <navPoint id="navpoint-197" playOrder="197">
           <navLabel>
             <text>Book Four</text>
           </navLabel>
           <content src="religion/mythicdawncommentaries.xhtml#book-four"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-155" playOrder="155">
+      <navPoint id="navpoint-198" playOrder="198">
         <navLabel>
           <text>Yngol and the Sea-Ghosts</text>
         </navLabel>
         <content src="religion/yngolandtheseaghosts.xhtml"/>
       </navPoint>
     </navPoint>
-    <navPoint id="navpoint-156" playOrder="156">
+    <navPoint id="navpoint-199" playOrder="199">
       <navLabel>
         <text>Travel</text>
       </navLabel>
       <content src="travel/travel.xhtml"/>
-      <navPoint id="navpoint-157" playOrder="157">
+      <navPoint id="navpoint-200" playOrder="200">
         <navLabel>
           <text>Ancestors and the Dunmer</text>
         </navLabel>
         <content src="travel/ancestorsandthedunmer.xhtml"/>
-        <navPoint id="navpoint-158" playOrder="158">
+        <navPoint id="navpoint-201" playOrder="201">
           <navLabel>
             <text>Ghosts Walk Among Them</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#ghosts-walk-among-them"/>
         </navPoint>
-        <navPoint id="navpoint-159" playOrder="159">
+        <navPoint id="navpoint-202" playOrder="202">
           <navLabel>
             <text>The Family Shrine</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#the-family-shrine"/>
         </navPoint>
-        <navPoint id="navpoint-160" playOrder="160">
+        <navPoint id="navpoint-203" playOrder="203">
           <navLabel>
             <text>The Ghost Fence</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#the-ghost-fence"/>
         </navPoint>
-        <navPoint id="navpoint-161" playOrder="161">
+        <navPoint id="navpoint-204" playOrder="204">
           <navLabel>
             <text>The Mortal Chill</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#the-mortal-chill"/>
         </navPoint>
-        <navPoint id="navpoint-162" playOrder="162">
+        <navPoint id="navpoint-205" playOrder="205">
           <navLabel>
             <text>Mad Spirits</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#mad-spirits"/>
         </navPoint>
-        <navPoint id="navpoint-163" playOrder="163">
+        <navPoint id="navpoint-206" playOrder="206">
           <navLabel>
             <text>Oblivion</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#oblivion"/>
         </navPoint>
-        <navPoint id="navpoint-164" playOrder="164">
+        <navPoint id="navpoint-207" playOrder="207">
           <navLabel>
             <text>Foreign Views of Dunmeri Ancestor Worship and Spirit Magic</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#foreign-views"/>
         </navPoint>
-        <navPoint id="navpoint-165" playOrder="165">
+        <navPoint id="navpoint-208" playOrder="208">
           <navLabel>
             <text>Telvanni “Necromancy”</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#telvanni-necromancy"/>
         </navPoint>
-        <navPoint id="navpoint-166" playOrder="166">
+        <navPoint id="navpoint-209" playOrder="209">
           <navLabel>
             <text>Publisher’s Note</text>
           </navLabel>
           <content src="travel/ancestorsandthedunmer.xhtml#publishers-note"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-167" playOrder="167">
+      <navPoint id="navpoint-210" playOrder="210">
         <navLabel>
           <text>Children of the Sky</text>
         </navLabel>
         <content src="travel/childrenofthesky.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-168" playOrder="168">
+      <navPoint id="navpoint-211" playOrder="211">
         <navLabel>
           <text>The City of Stone</text>
         </navLabel>
         <content src="travel/thecityofstone.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-169" playOrder="169">
+      <navPoint id="navpoint-212" playOrder="212">
         <navLabel>
           <text>An Explorer’s Guide to Skyrim</text>
         </navLabel>
         <content src="travel/anexplorersguidetoskyrim.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-170" playOrder="170">
+      <navPoint id="navpoint-213" playOrder="213">
         <navLabel>
           <text>A Gentleman’s Guide to Whiterun</text>
         </navLabel>
         <content src="travel/agentlemansguidetowhiterun.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-171" playOrder="171">
+      <navPoint id="navpoint-214" playOrder="214">
         <navLabel>
           <text>Glories and Laments</text>
         </navLabel>
         <content src="travel/gloriesandlaments.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-172" playOrder="172">
+      <navPoint id="navpoint-215" playOrder="215">
         <navLabel>
           <text>Hanging Gardens</text>
         </navLabel>
         <content src="travel/hanginggardens.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-173" playOrder="173">
+      <navPoint id="navpoint-216" playOrder="216">
         <navLabel>
           <text>The Holds of Skyrim</text>
         </navLabel>
         <content src="travel/theholdsofskyrim.xhtml"/>
-        <navPoint id="navpoint-174" playOrder="174">
+        <navPoint id="navpoint-217" playOrder="217">
           <navLabel>
             <text>Eastmarch</text>
           </navLabel>
           <content src="travel/theholdsofskyrim.xhtml#eastmarch"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-175" playOrder="175">
+      <navPoint id="navpoint-218" playOrder="218">
         <navLabel>
           <text>Mysterious Akavir</text>
         </navLabel>
         <content src="travel/mysteriousakavir.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-176" playOrder="176">
+      <navPoint id="navpoint-219" playOrder="219">
         <navLabel>
           <text>On Stepping Lightly</text>
         </navLabel>
         <content src="travel/onsteppinglightly.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-177" playOrder="177">
+      <navPoint id="navpoint-220" playOrder="220">
         <navLabel>
           <text>Walking the World, Vol XI</text>
         </navLabel>
         <content src="travel/walkingtheworldvolxi.xhtml"/>
-        <navPoint id="navpoint-178" playOrder="178">
+        <navPoint id="navpoint-221" playOrder="221">
           <navLabel>
             <text>Solitude’s Surroundings</text>
           </navLabel>
           <content src="travel/walkingtheworldvolxi.xhtml#solitudes-surroundings"/>
         </navPoint>
-        <navPoint id="navpoint-179" playOrder="179">
+        <navPoint id="navpoint-222" playOrder="222">
           <navLabel>
             <text>The Gates of Solitude</text>
           </navLabel>
           <content src="travel/walkingtheworldvolxi.xhtml#the-gates-of-solitude"/>
         </navPoint>
-        <navPoint id="navpoint-180" playOrder="180">
+        <navPoint id="navpoint-223" playOrder="223">
           <navLabel>
             <text>The Well District</text>
           </navLabel>
           <content src="travel/walkingtheworldvolxi.xhtml#the-well-district"/>
         </navPoint>
-        <navPoint id="navpoint-181" playOrder="181">
+        <navPoint id="navpoint-224" playOrder="224">
           <navLabel>
             <text>Castle Dour</text>
           </navLabel>
           <content src="travel/walkingtheworldvolxi.xhtml#castle-dour"/>
         </navPoint>
-        <navPoint id="navpoint-182" playOrder="182">
+        <navPoint id="navpoint-225" playOrder="225">
           <navLabel>
             <text>The Bards College</text>
           </navLabel>
           <content src="travel/walkingtheworldvolxi.xhtml#the-bards-college"/>
         </navPoint>
-        <navPoint id="navpoint-183" playOrder="183">
+        <navPoint id="navpoint-226" playOrder="226">
           <navLabel>
             <text>The Blue Palace</text>
           </navLabel>
           <content src="travel/walkingtheworldvolxi.xhtml#the-blue-palace"/>
         </navPoint>
-        <navPoint id="navpoint-184" playOrder="184">
+        <navPoint id="navpoint-227" playOrder="227">
           <navLabel>
             <text>Other Points of Interest</text>
           </navLabel>
@@ -1114,133 +1372,133 @@
         </navPoint>
       </navPoint>
     </navPoint>
-    <navPoint id="navpoint-185" playOrder="185">
+    <navPoint id="navpoint-228" playOrder="228">
       <navLabel>
         <text>Unobtainable Books</text>
       </navLabel>
       <content src="unobtainable/unobtainable.xhtml"/>
-      <navPoint id="navpoint-186" playOrder="186">
+      <navPoint id="navpoint-229" playOrder="229">
         <navLabel>
           <text>Gallus’s Journal</text>
         </navLabel>
         <content src="unobtainable/gallusjournal.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-187" playOrder="187">
+      <navPoint id="navpoint-230" playOrder="230">
         <navLabel>
           <text>Habd’s Death Letter</text>
         </navLabel>
         <content src="unobtainable/habdsdeathletter.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-188" playOrder="188">
+      <navPoint id="navpoint-231" playOrder="231">
         <navLabel>
           <text>Letter from Jon</text>
         </navLabel>
         <content src="unobtainable/letterfromjon.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-189" playOrder="189">
+      <navPoint id="navpoint-232" playOrder="232">
         <navLabel>
           <text>Letter to Vals Veran</text>
         </navLabel>
         <content src="unobtainable/lettertovalsveran.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-190" playOrder="190">
+      <navPoint id="navpoint-233" playOrder="233">
         <navLabel>
           <text>Mzinchaleft Guard’s Note</text>
         </navLabel>
         <content src="unobtainable/mzinchaleftguardsnote.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-191" playOrder="191">
+      <navPoint id="navpoint-234" playOrder="234">
         <navLabel>
           <text>Scribbled Note</text>
         </navLabel>
         <content src="unobtainable/scribblednote.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-192" playOrder="192">
+      <navPoint id="navpoint-235" playOrder="235">
         <navLabel>
           <text>The Secrets of Ragnvald</text>
         </navLabel>
         <content src="unobtainable/secretsofregnvald.xhtml"/>
       </navPoint>
-      <navPoint id="navpoint-193" playOrder="193">
+      <navPoint id="navpoint-236" playOrder="236">
         <navLabel>
           <text>Unsent Afflicted Letter</text>
         </navLabel>
         <content src="unobtainable/unsentafflictedletter.xhtml"/>
       </navPoint>
     </navPoint>
-    <navPoint id="navpoint-194" playOrder="194">
+    <navPoint id="navpoint-237" playOrder="237">
       <navLabel>
         <text>Creation Club</text>
       </navLabel>
       <content src="creationclub/creationclub.xhtml"/>
-      <navPoint id="navpoint-195" playOrder="195">
+      <navPoint id="navpoint-238" playOrder="238">
         <navLabel>
           <text>The Crimson Dirks</text>
         </navLabel>
         <content src="creationclub/thecrimsondirks.xhtml"/>
-        <navPoint id="navpoint-196" playOrder="196">
+        <navPoint id="navpoint-239" playOrder="239">
           <navLabel>
             <text>Book 1</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book1"/>
         </navPoint>
-        <navPoint id="navpoint-197" playOrder="197">
+        <navPoint id="navpoint-240" playOrder="240">
           <navLabel>
             <text>Book 2</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book2"/>
         </navPoint>
-        <navPoint id="navpoint-198" playOrder="198">
+        <navPoint id="navpoint-241" playOrder="241">
           <navLabel>
             <text>Book 3</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book3"/>
         </navPoint>
-        <navPoint id="navpoint-199" playOrder="199">
+        <navPoint id="navpoint-242" playOrder="242">
           <navLabel>
             <text>Book 4</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book4"/>
         </navPoint>
-        <navPoint id="navpoint-200" playOrder="200">
+        <navPoint id="navpoint-243" playOrder="243">
           <navLabel>
             <text>Book 5</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book5"/>
         </navPoint>
-        <navPoint id="navpoint-201" playOrder="201">
+        <navPoint id="navpoint-244" playOrder="244">
           <navLabel>
             <text>Book 6</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book6"/>
         </navPoint>
-        <navPoint id="navpoint-202" playOrder="202">
+        <navPoint id="navpoint-245" playOrder="245">
           <navLabel>
             <text>Book 7</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book7"/>
         </navPoint>
-        <navPoint id="navpoint-203" playOrder="203">
+        <navPoint id="navpoint-246" playOrder="246">
           <navLabel>
             <text>Book 8</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book8"/>
         </navPoint>
-        <navPoint id="navpoint-204" playOrder="204">
+        <navPoint id="navpoint-247" playOrder="247">
           <navLabel>
             <text>Book 9</text>
           </navLabel>
           <content src="creationclub/thecrimsondirks.xhtml#book9"/>
         </navPoint>
       </navPoint>
-      <navPoint id="navpoint-205" playOrder="205">
+      <navPoint id="navpoint-248" playOrder="248">
         <navLabel>
           <text>Dinner Menu</text>
         </navLabel>
         <content src="creationclub/dinnermenu.xhtml"/>
       </navPoint>
     </navPoint>
-    <navPoint id="navpoint-206" playOrder="206">
+    <navPoint id="navpoint-249" playOrder="249">
       <navLabel>
         <text>Editor’s Notes</text>
       </navLabel>

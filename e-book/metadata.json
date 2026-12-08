@@ -536,6 +536,60 @@
 								"fileName": "journals/cicerosjournal.xhtml#vol5"
 							}
 						]
+					},
+					{
+						"pageName": "A Dream of Sovngarde",
+						"fileName": "journals/adreamofsovngarde.xhtml"
+					},
+					{
+						"pageName": "Flight from the Thalmor",
+						"fileName": "journals/flightfromthethalmor.xhtml"
+					},
+					{
+						"pageName": "Gallus’s Encoded Journal",
+						"fileName": "journals/gallusencodedjournal.xhtml"
+					},
+					{
+						"pageName": "Rising Threat",
+						"fileName": "journals/risingthreat.xhtml",
+						"subheadings": [
+							{
+								"pageName": "Volume I",
+								"fileName": "journals/risingthreat.xhtml#vol1"
+							},
+							{
+								"pageName": "Volume II",
+								"fileName": "journals/risingthreat.xhtml#vol2"
+							},
+							{
+								"pageName": "Volume III",
+								"fileName": "journals/risingthreat.xhtml#vol3"
+							},
+							{
+								"pageName": "Volume IV",
+								"fileName": "journals/risingthreat.xhtml#vol4"
+							}
+						]
+					},
+					{
+						"pageName": "Ruins of Kemel-Ze",
+						"fileName": "journals/ruinsofkemelze.xhtml"
+					},
+					{
+						"pageName": "Skorm Snow-Strider’s Journal",
+						"fileName": "journals/skormsnowstridersjournal.xhtml"
+					},
+					{
+						"pageName": "Twin Secrets",
+						"fileName": "journals/twinsecrets.xhtml"
+					},
+					{
+						"pageName": "Wabbajack",
+						"fileName": "journals/wabbajack.xhtml"
+					},
+					{
+						"pageName": "Watcher of Stones",
+						"fileName": "journals/watcherofstones.xhtml"
 					}
 				]
 			},
@@ -614,8 +668,134 @@
 				"fileName": "plays/plays.xhtml",
 				"subheadings": [
 					{
+						"pageName": "Death Blow of Abernanit",
+						"fileName": "plays/deathblowofabernanit.xhtml"
+					},
+					{
+						"pageName": "Five Songs of King Wulfharth",
+						"fileName": "plays/fivesongsofkingwulfharth.xhtml",
+						"subheadings": [
+							{
+								"pageName": "Shor’s Tongue",
+								"fileName": "plays/fivesongsofkingwulfharth.xhtml#shors-tongue"
+							},
+							{
+								"pageName": "Kyne’s Son",
+								"fileName": "plays/fivesongsofkingwulfharth.xhtml#kynes-son"
+							},
+							{
+								"pageName": "Old Knocker",
+								"fileName": "plays/fivesongsofkingwulfharth.xhtml#old-knocker"
+							},
+							{
+								"pageName": "The Ash King",
+								"fileName": "plays/fivesongsofkingwulfharth.xhtml#the-ash-king"
+							},
+							{
+								"pageName": "Red Mountain",
+								"fileName": "plays/fivesongsofkingwulfharth.xhtml#red-mountain"
+							},
+							{
+								"pageName": "The Secret Song of Wulfharth Ash-King",
+								"fileName": "plays/fivesongsofkingwulfharth.xhtml#secret-song"
+							}
+						]
+					},
+					{
+						"pageName": "The Four Totems of Volskygge",
+						"fileName": "plays/thefourtotemsofvolskygge.xhtml"
+					},
+					{
+						"pageName": "Horror of Castle Xyr",
+						"fileName": "plays/horrorofcastlexyr.xhtml"
+					},
+					{
+						"pageName": "A Hypothetical Treachery",
+						"fileName": "plays/ahypotheticaltreachery.xhtml"
+					},
+					{
+						"pageName": "King Olaf’s Verse",
+						"fileName": "plays/kingolafsverse.xhtml"
+					},
+					{
 						"pageName": "Legend of Krately House",
 						"fileName": "plays/legendofkratelyhouse.xhtml"
+					},
+					{
+						"pageName": "Love Poem",
+						"fileName": "plays/lovepoem.xhtml"
+					},
+					{
+						"pageName": "The Lusty Argonian Maid",
+						"fileName": "plays/thelustyargonianmaid.xhtml",
+						"subheadings": [
+							{
+								"pageName": "Volume 1 – Act IV, Scene III",
+								"fileName": "plays/thelustyargonianmaid.xhtml#act4-scene3"
+							},
+							{
+								"pageName": "Volume 2 – Act VII, Scene II",
+								"fileName": "plays/thelustyargonianmaid.xhtml#act7-scene2"
+							}
+						]
+					},
+					{
+						"pageName": "Ode to the Tundrastriders",
+						"fileName": "plays/odetothetundrastriders.xhtml"
+					},
+					{
+						"pageName": "Pirate King of the Abecean",
+						"fileName": "plays/piratekingoftheabecean.xhtml"
+					},
+					{
+						"pageName": "Power of the Elements",
+						"fileName": "plays/poweroftheelements.xhtml"
+					},
+					{
+						"pageName": "The Red Book of Riddles",
+						"fileName": "plays/theredbookofriddles.xhtml"
+					},
+					{
+						"pageName": "Song of Hrormir",
+						"fileName": "plays/songofhrormir.xhtml"
+					},
+					{
+						"pageName": "Song of the Alchemists",
+						"fileName": "plays/songofthealchemists.xhtml"
+					},
+					{
+						"pageName": "Song of the Askelde Men",
+						"fileName": "plays/songoftheaskeldemen.xhtml"
+					},
+					{
+						"pageName": "Songs of Skyrim",
+						"fileName": "plays/songsofskyrim.xhtml",
+						"subheadings": [
+							{
+								"pageName": "Ragnar the Red",
+								"fileName": "plays/songsofskyrim.xhtml#ragnar-the-red"
+							},
+							{
+								"pageName": "The Dragonborn Comes",
+								"fileName": "plays/songsofskyrim.xhtml#the-dragonborn-comes"
+							},
+							{
+								"pageName": "The Age of Oppression & The Age of Aggression",
+								"fileName": "plays/songsofskyrim.xhtml#age-of-oppression"
+							},
+							{
+								"pageName": "Song of the Dragonborn",
+								"fileName": "plays/songsofskyrim.xhtml#song-of-the-dragonborn"
+							},
+							{
+								"pageName": "Tale of the Tongues",
+								"fileName": "plays/songsofskyrim.xhtml#tale-of-the-tongues"
+							}
+						]
+					},
+					{
+						"pageName": "The Third Door",
+						"fileName": "plays/thethirddoor.xhtml"
 					},
 					{
 						"pageName": "Yellow Book of Riddles",

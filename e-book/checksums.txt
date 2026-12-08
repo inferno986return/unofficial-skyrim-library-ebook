@@ -2,9 +2,9 @@
 
 WARNING: MD5 is cryptographically weak. Use SHA-256 or SHA-512 instead.
 
-Checksum values for SkyrimLibraryUnofficial.epub on 2026-12-08 01:50:48+00:00 UTC
+Checksum values for SkyrimLibraryUnofficial.epub on 2026-12-08 02:17:40+00:00 UTC
 =======================================================================
 
-MD5: 634399453d78d8421e934ad8635caaee
-SHA-256: d1a5a2371211cb0f60cbdcec9fe0ae84ecaaf03126e3f52fdb61a21f3c7a8df0
-SHA-512: a3bf42a844c7812b6e9fc921f7f79189943d0b224578820231525fb37324cfd94a8d1b01029c038fc01be1c8da60a2cf5bf94a56aee7249400e2e6b45a39a4bf
+MD5: fa43f1d862f26591856849a98da49fb7
+SHA-256: 067e6ec089fce60ff22051726d56b0a1d43c9980e8493c64f7d82ae635e3dbfb
+SHA-512: b087bf306afed2aaa19cf8cf0873d50b80dafdd32dee9e7994003603d41514800573fcfe556cba2e96909059a94451289a217aff752a967e18e8e0eb0995d2e5
